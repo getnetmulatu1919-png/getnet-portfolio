@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Zemen Calendar | Getnet Mulatu</title>
+  <meta name="description" content="Zemen Calendar: an Ethiopian smart calendar in Amharic and English with holidays, fasting seasons, saints' days, a smart assistant and a date converter.">
+  <link rel="icon" href="images/avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&family=Noto+Sans+Ethiopic:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body>
+  <div class="flag" aria-hidden="true"></div>
+  <header class="bar">
+    <div class="in bar-in">
+      <a class="logo" href="index.html">Getnet<span>.</span></a>
+      <div class="tools" style="margin-left:auto">
+        <button id="lang-btn" class="tool" type="button">አማ</button>
+        <button id="theme-btn" class="tool" type="button" aria-label="Switch light and dark theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="in">
+    <section class="cal-top">
+      <a class="back" href="index.html#projects">&larr; <span data-i18n="back">Back to portfolio</span></a>
+      <div class="student glass">
+        <img src="images/avatar.jpg" alt="" width="64" height="64">
+        <div>
+          <h1 id="s-name">Getnet Mulatu</h1>
+          <ul id="s-info"></ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="cal-layout">
+      <section aria-labelledby="month-title">
+        <article class="glass assist" aria-live="polite">
+          <h3 data-i18n="assist_h">Smart assistant</h3>
+          <ul id="assist"></ul>
+        </article>
+        <div class="cal-nav" style="margin-top:1.5rem">
+          <button class="btn" id="prev" type="button" data-i18n="prev">Previous</button>
+          <h2 id="month-title"></h2>
+          <button class="btn" id="next" type="button" data-i18n="next">Next</button>
+          <button class="btn primary" id="go-today" type="button" data-i18n="today">Today</button>
+        </div>
+        <ul class="legend">
+          <li><i class="i-h"></i><span data-i18n="legend_h">Holiday</span></li>
+          <li><i class="i-f"></i><span data-i18n="legend_f">Fasting</span></li>
+          <li><i class="i-s"></i><span data-i18n="legend_s">Saint's day</span></li>
+        </ul>
+        <div class="grid heads" id="heads" aria-hidden="true"></div>
+        <div class="grid" id="grid"></div>
+      </section>
+
+      <aside class="side">
+        <section class="glass detail" aria-live="polite">
+          <h3 data-i18n="sel_h">Selected day</h3>
+          <p id="sel-title" class="out"></p>
+          <ul id="sel-list"></ul>
+        </section>
+        <section class="glass">
+          <h3 data-i18n="up_h">Upcoming public holidays</h3>
+          <ul class="upcoming" id="upcoming"></ul>
+        </section>
+        <section class="glass" id="convert">
+          <h3 data-i18n="conv_h">Convert a date</h3>
+          <div class="conv">
+            <label><span data-i18n="conv_g">Gregorian date</span><input type="date" id="g-in"></label>
+            <p class="out" id="g-out" aria-live="polite"></p>
+            <fieldset style="border:0;padding:0;margin:0">
+              <legend data-i18n="conv_e">Ethiopian date</legend>
+              <div class="three">
+                <label><span data-i18n="c_day">Day</span><input type="number" id="e-d" min="1" max="30"></label>
+                <label><span data-i18n="c_month">Month</span><select id="e-m"></select></label>
+                <label><span data-i18n="c_year">Year</span><input type="number" id="e-y" min="1" max="9999"></label>
+              </div>
+            </fieldset>
+            <p class="out" id="e-out" aria-live="polite"></p>
+          </div>
+        </section>
+      </aside>
+      <p class="note" data-i18n="note"></p>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/ethiopic.js"></script>
+  <script src="js/zemen-data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/zemen.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Getnet Mulatu | Information Systems Student Portfolio</title>
+  <meta name="description" content="Portfolio of Getnet Mulatu, a third-year Information Systems student at the University of Gondar. Web projects, the Zemen Ethiopian smart calendar, skills and contact.">
+  <meta property="og:title" content="Getnet Mulatu | Portfolio">
+  <meta property="og:description" content="Third-year Information Systems student, frontend and Node.js developer, creator of the Zemen smart calendar.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/about.jpg">
+  <link rel="icon" href="images/avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&family=Noto+Sans+Ethiopic:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip" href="#about" data-i18n="skip">Skip to content</a>
+  <div class="flag" aria-hidden="true"></div>
+  <header class="bar">
+    <div class="in bar-in">
+      <a class="logo" href="#home">Getnet<span>.</span></a>
+      <nav id="nav" aria-label="Main">
+        <a href="#home" data-i18n="nav_home">Home</a>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#education" data-i18n="nav_education">Education</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#videos" data-i18n="nav_videos">Videos</a>
+        <a href="#journey" data-i18n="nav_journey">Journey</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="tools">
+        <button id="lang-btn" class="tool" type="button">አማ</button>
+        <button id="theme-btn" class="tool" type="button" aria-label="Switch light and dark theme">◐</button>
+        <button id="menu-btn" class="tool menu" type="button" aria-expanded="false" aria-controls="nav" data-i18n="menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="in hero-in">
+        <div class="hero-text">
+          <p class="pill" data-i18n="hero_pill">Information Systems · Year 3</p>
+          <h1 data-i18n="hero_hello">Hello, I'm Getnet Mulatu</h1>
+          <p class="role" data-i18n="hero_role">Third-Year Information Systems Student | Frontend and Node.js Developer</p>
+          <p class="lead" data-i18n="hero_text">I turn real needs into working web systems.</p>
+          <div class="row">
+            <a class="btn primary" href="#projects" data-i18n="btn_work">Explore my work</a>
+            <a class="btn" href="zemen.html" data-i18n="btn_cal">Open Zemen Calendar</a>
+          </div>
+          <ul class="stats">
+            <li><b id="stat-count">5</b><span data-i18n="stat_projects">Projects</span></li>
+            <li><b>3</b><span data-i18n="stat_year">Year 3</span></li>
+            <li><b>UoG</b><span data-i18n="stat_uni">University of Gondar</span></li>
+          </ul>
+        </div>
+        <figure class="portrait"><img src="images/about.jpg" alt="Getnet Mulatu standing in a green park" width="640" height="800" fetchpriority="high"></figure>
+      </div>
+    </section>
+
+    <section class="in block about" id="about">
+      <img class="headshot" src="images/headshot.jpg" alt="Close-up portrait of Getnet" width="600" height="600" loading="lazy">
+      <div>
+        <h2 data-i18n="about_h">About me</h2>
+        <p class="sub" data-i18n="about_title">Curious, practical and always building</p>
+        <p data-i18n="about_p1"></p>
+        <p data-i18n="about_p2"></p>
+        <ul class="chips">
+          <li data-i18n="val_1">Problem solving</li><li data-i18n="val_2">Continuous learning</li>
+          <li data-i18n="val_3">Clean design</li><li data-i18n="val_4">Amharic and English</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="in block" id="education">
+      <h2 data-i18n="edu_h">Education</h2>
+      <p class="sub" data-i18n="edu_title">Academic background</p>
+      <div class="edu">
+        <div class="glass">
+          <h3 data-i18n="edu_uni">University of Gondar</h3>
+          <p data-i18n="edu_dept"></p>
+          <p data-i18n="edu_level"></p>
+          <p class="mini" data-i18n="edu_courses">Relevant courses</p>
+          <ul class="chips">
+            <li>Internet Programming</li><li>Advanced Database Systems</li><li>Computer Networking</li>
+            <li>Data Communications</li><li>Human-Computer Interaction</li><li>Programming Fundamentals</li>
+          </ul>
+        </div>
+        <ol class="timeline">
+          <li><h3 data-i18n="tl_1_h">Foundations</h3><p data-i18n="tl_1_p"></p></li>
+          <li class="now"><h3 data-i18n="tl_2_h">Year 3</h3><p data-i18n="tl_2_p"></p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="in block" id="skills">
+      <h2 data-i18n="skills_h">Technical skills</h2>
+      <p class="sub" data-i18n="skills_title">Tools and technologies I use</p>
+      <div class="cards">
+        <article class="glass"><h3 data-i18n="cat_front">Frontend</h3><ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul></article>
+        <article class="glass"><h3 data-i18n="cat_back">Backend</h3><ul class="chips"><li>Node.js</li><li>Express</li><li>REST APIs</li></ul></article>
+        <article class="glass"><h3 data-i18n="cat_db">Databases</h3><ul class="chips"><li>SQL</li><li>MySQL</li></ul></article>
+        <article class="glass"><h3 data-i18n="cat_net">Networking</h3><ul class="chips"><li>TCP/IP</li><li data-i18n="sk_osi">OSI model</li><li data-i18n="sk_sub">Subnetting</li></ul></article>
+        <article class="glass"><h3 data-i18n="cat_prog">Programming</h3><ul class="chips"><li>Java</li><li>C++</li><li data-i18n="sk_algo">Algorithms</li></ul></article>
+        <article class="glass"><h3 data-i18n="cat_design">Design</h3><ul class="chips"><li data-i18n="sk_hci">Human-Computer Interaction</li><li data-i18n="sk_bi">Bilingual interfaces</li><li data-i18n="sk_vi">Visual identity</li></ul></article>
+      </div>
+    </section>
+
+    <section class="in block" id="projects">
+      <h2 data-i18n="projects_h">Projects</h2>
+      <p class="sub" data-i18n="projects_title">Selected work</p>
+      <div class="cards projects" id="project-list"></div>
+    </section>
+
+    <section class="in block" id="videos">
+      <h2 data-i18n="videos_h">Videos</h2>
+      <p class="sub" data-i18n="videos_title">From my YouTube channel</p>
+      <iframe id="yt-frame" title="YouTube uploads" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p><a class="btn" id="yt-open" target="_blank" rel="noopener" data-i18n="btn_yt">Open channel on YouTube</a></p>
+    </section>
+
+    <section class="in block" id="journey">
+      <h2 data-i18n="journey_h">Journey</h2>
+      <p class="sub" data-i18n="journey_title">How I grow</p>
+      <div class="cards four">
+        <article class="glass"><span class="num">1</span><h3 data-i18n="j1_h"></h3><p data-i18n="j1_p"></p></article>
+        <article class="glass"><span class="num">2</span><h3 data-i18n="j2_h"></h3><p data-i18n="j2_p"></p></article>
+        <article class="glass"><span class="num">3</span><h3 data-i18n="j3_h"></h3><p data-i18n="j3_p"></p></article>
+        <article class="glass"><span class="num">4</span><h3 data-i18n="j4_h"></h3><p data-i18n="j4_p"></p></article>
+      </div>
+    </section>
+
+    <section class="in block" id="contact">
+      <h2 data-i18n="contact_h">Contact</h2>
+      <p class="sub" data-i18n="contact_title">Let's connect</p>
+      <div class="contact">
+        <div>
+          <p data-i18n="contact_p"></p>
+          <ul class="linklist">
+            <li><a id="l-mail" href="#"></a></li>
+            <li><a id="l-linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a id="l-github" href="#" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a id="l-youtube" href="#" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+        <form id="contact-form" class="glass" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="contact">
+          <p class="trap" aria-hidden="true"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <label><span data-i18n="f_name">Your name</span><input name="name" autocomplete="name" required maxlength="100"></label>
+          <label><span data-i18n="f_email">Your email</span><input name="email" type="email" autocomplete="email" required maxlength="150"></label>
+          <label><span data-i18n="f_msg">Message</span><textarea name="message" rows="5" required maxlength="3000"></textarea></label>
+          <button class="btn primary" type="submit" data-i18n="f_send">Send message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="in foot">
+    <p>&copy; <span id="year"></span> Getnet Mulatu · <span data-i18n="foot">Information Systems, University of Gondar</span></p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/ethiopic.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
