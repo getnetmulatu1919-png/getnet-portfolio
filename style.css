@@ -146,3 +146,13 @@ input,textarea,select{font:400 1rem var(--fb);padding:.7rem .8rem;border:1.5px s
   .project.featured{flex-direction:column;align-items:flex-start}
   .cell{min-height:3.3rem}.cell small{display:none}
 }
+
+/* ===== MARQUEE band (added — uses your theme vars so it adapts to light/dark) ===== */
+.marquee{overflow:hidden;border-top:1px solid var(--stroke);border-bottom:1px solid var(--stroke);padding:.9rem 0;background:var(--glass)}
+.marquee-track{display:flex;width:max-content;animation:marquee 22s linear infinite}
+.mgroup{display:flex;gap:2.5rem;padding-right:2.5rem}
+.mgroup span{white-space:nowrap;font:600 1.05rem var(--fb);letter-spacing:.02em;color:var(--green)}
+.mgroup span::after{content:"•";margin-left:2.5rem;color:var(--gold)}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee-track{animation:none}}
