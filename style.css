@@ -89,8 +89,7 @@ input,textarea,select{font:400 1rem var(--fb);padding:.7rem .8rem;border:1.5px s
 #form-status{margin:0;min-height:1.6em;font-weight:600;color:var(--green)}
 .foot{padding-block:2rem;border-top:1px solid var(--stroke);color:var(--muted)}
 .foot p{margin:0}
-
-/* ===== Calendar page ===== */
+/* Calendar page */
 .cal-top{padding-block:2rem 0}
 .back{display:inline-block;margin-bottom:1rem;font-weight:600;text-decoration:none}
 .student{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem}
@@ -134,37 +133,16 @@ input,textarea,select{font:400 1rem var(--fb);padding:.7rem .8rem;border:1.5px s
 .conv .three{display:grid;grid-template-columns:4.5rem 1fr 5.5rem;gap:.5rem}
 .out{margin:.2rem 0 0;font-weight:600;color:var(--green);min-height:1.5em}
 .note{color:var(--muted);font-size:.9rem;grid-column:1/-1}
-
-/* ===== Responsive ===== */
 @media (max-width:900px){
   .tool.menu{display:inline-block}
   .bar-in{flex-wrap:wrap}
   #nav{display:none;order:5;flex-basis:100%;margin:0;flex-direction:column}
   #nav.open{display:flex}
   .tools{margin-left:auto}
-  .hero-in{grid-template-columns:1fr;padding-block:2rem 3rem}
-  .portrait{order:-1;max-width:200px;margin:0 auto 1.5rem;justify-self:center}
-  .portrait img{border-radius:50%;box-shadow:0 0 0 6px var(--green),0 0 0 12px var(--gold);width:180px;height:180px;object-fit:cover}
-  .about,.edu,.contact,.cal-layout{grid-template-columns:1fr}
+  .hero-in,.about,.edu,.contact,.cal-layout{grid-template-columns:1fr}
   .hero-in{padding-block:2.5rem 4rem}
+  .portrait{max-width:260px;margin-bottom:2rem}
   .headshot{max-width:220px}
   .project.featured{flex-direction:column;align-items:flex-start}
-  .cell{min-height:3.3rem}
-  .cell small{display:none}
+  .cell{min-height:3.3rem}.cell small{display:none}
 }
-
-/* ===== Skills marquee band ===== */
-.marquee{overflow:hidden;border-top:1px solid var(--stroke);border-bottom:1px solid var(--stroke);padding:.9rem 0;background:var(--glass)}
-.marquee-track{display:flex;width:max-content;animation:marquee 22s linear infinite}
-.mgroup{display:flex;gap:2.5rem;padding-right:2.5rem}
-.mgroup span{white-space:nowrap;font:600 1.05rem var(--fb);letter-spacing:.02em;color:var(--green)}
-.mgroup span::after{content:"•";margin-left:2.5rem;color:var(--gold)}
-.marquee:hover .marquee-track{animation-play-state:paused}
-@keyframes marquee{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.marquee-track{animation:none}}
-
-/* ===== Name marquee (H1 ticker) ===== */
-.name-marquee{overflow:hidden;margin:0 0 .2rem}
-.name-marquee .marquee-track{animation-duration:14s}
-.name-marquee h1{margin:0;white-space:nowrap}
-.name-marquee h1::after{content:"✦";margin-left:2.5rem;color:var(--gold);font-size:.5em;vertical-align:middle}
