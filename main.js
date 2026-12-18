@@ -2,7 +2,7 @@ const $ = (id) => document.getElementById(id);
 const S = window.SITE;
 
 const PROJECTS = [
-  { status: 'st_live', featured: true, img: 'images/zemen.svg', title: 'Zemen Calendar', tags: ['JavaScript', 'HTML', 'CSS'], href: 'zemen.html',
+  { status: 'st_live', featured: true, img: 'zemen.svg', title: 'Zemen Calendar', tags: ['JavaScript', 'HTML', 'CSS'], href: 'zemen.html',
     en: ['An Ethiopian smart calendar in Amharic and English. It shows holidays, fasting seasons and saints\' days, includes a date converter, and a smart assistant that tells you what today is.', 'Open calendar'],
     am: ['በአማርኛ እና በእንግሊዝኛ የሚሠራ የኢትዮጵያ ብልህ የቀን መቁጠሪያ። በዓላትን፣ የጾም ወቅቶችን እና የቅዱሳን መታሰቢያዎችን ያሳያል፤ የቀን መቀየሪያ እና የዛሬን ቀን የሚነግር ብልህ ረዳት አለው።', 'ካሌንደሩን ክፈት'] },
   { status: 'st_concept', title: 'Electronics Trading System', tags: ['Information system', 'Database design'],
