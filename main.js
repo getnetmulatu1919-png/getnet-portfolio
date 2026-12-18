@@ -13,7 +13,7 @@ const PROJECTS = [
     am: ['ምዝገባ፣ መግቢያ እና የመልዕክት ዳሽቦርድ። በHTML፣ CSS እና JavaScript የተሠራ የፊት ገጽ ሐሳብ። ሲዘጋጅ ሪፖዚተሪው ይያያዛል።', 'ሪፖዚተሪ በቅርቡ'] },
   { status: 'st_published', title: 'Nagenawiw Channel Design', tags: ['Visual identity', 'YouTube'], href: S.youtube, external: true,
     en: ['Visual identity and content presentation for the Nagenawiw Begena music channel on YouTube.', 'Watch on YouTube'],
-    am: ['ለNagenawiw የቤገና ሙዚቃ ቻናል በዩቲዩብ የምስል መለያ እና የይዘት አቀራረብ።', 'በዩቲዩብ ይመልከቱ'] },
+    am: ['ለNagenawiw የቤገና የበገና መዝሙር ቻናል በዩቲዩብ የምስል መለያ እና የይዘት አቀራረብ።', 'በዩቲዩብ ይመልከቱ'] },
   { status: 'st_live', title: 'Date Converter', tags: ['JavaScript', 'Ethiopian calendar'], href: 'zemen.html#convert',
     en: ['Convert dates between the Ethiopian and Gregorian calendars. Part of the Zemen Calendar.', 'Try the converter'],
     am: ['በኢትዮጵያ እና በግሪጎሪያን ዘመን አቆጣጠር መካከል ቀኖችን ይቀይሩ። የዘመን የቀን መቁጠሪያ አካል ነው።', 'መቀየሪያውን ይሞክሩ'] },
